@@ -1,0 +1,4 @@
+psutil>=5.9
+colorama>=0.4
+rich>=13.0
+click>=8.1
